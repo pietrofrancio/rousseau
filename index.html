@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rousseau</title>
+  <link rel="stylesheet" href="./css/styleHome.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="img-box">
+      <img id="slide" src="./img/rousseau foto.jpg" alt="Jean-Jacques Rousseau">
+    </div>
+    <div class="text-box">
+      <h1>BEM-VINDOS.<br> CONHEÇAM <span>ROUSSEAU</span></h1>
+      <p>FILÓSOFO ILUMINISTA</p>
+    </div>
+  </div>
+
+  <!-- 
+Mudar para prog dps -->
+  <script>
+    const imagens = [
+      "./img/rousseau foto.jpg",
+      "./img/rousseau foto 2.jpg",
+      "./img/rousseau foto 4.jpg"
+    ];
+
+    let index = 0;
+    const slide = document.getElementById("slide");
+
+    setInterval(() => {
+      index = (index + 1) % imagens.length;
+      slide.src = imagens[index];
+    }, 3000); // troca a cada 3 segundos
+  </script>
+
+  <div class="titulo5">
+    <h1>PRINCIPAIS <span>IDEIAS:</span></h1>
+  </div>
+  <div class="container2">
+    <div class="caixas">
+      <p class="titulo_caixa">EDUCAÇÃO NATURAL</p>
+      <p class="conteudo_caixa">No Emílio, Rousseau propõe que a criança aprenda em contato direto com a natureza,
+        respeitando seu desenvolvimento natural. A educação deve ser prática, libertadora e formar indivíduos autônomos,
+        conscientes e preparados para a vida social.</p>
+    </div>
+
+    <div class="caixas">
+      <p class="titulo_caixa">O CONTRATO SOCIAL</p>
+      <p class="conteudo_caixa">Rousseau afirma que a liberdade só é plena quando os cidadãos se unem em comunidade. O
+        Contrato Social defende que a soberania pertence ao povo e a vontade geral garante igualdade, justiça e
+        participação coletiva.</p>
+    </div>
+
+    <div class="caixas">
+      <p class="titulo_caixa">CRÍTICA À SOCIEDADE</p>
+      <p class="conteudo_caixa">No Discurso sobre a desigualdade, Rousseau fala que a sociedade corrompeu o ser humano.
+        Enquanto no estado de natureza prevalecia liberdade, a vida social trouxe desigualdade, injustiça e dependência
+        crescente entre as pessoas.</p>
+    </div>
+
+  </div>
+
+  <section class="obras_container">
+    <div class="obras_texto">
+      <h1>
+        PRINCIPAIS <br>OBRAS DE <br><span>JEAN-JACQUES <br>ROUSSEAU!</span>
+      </h1>
+      <!-- /*VIDEO*/ -->
+      <div class="video_obras">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/jNJ0wsdbQqk?si=sy_1C2u4L1qo8JIa"
+          title="YouTube video player" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <!-- /*FIM DO VIDEO*/ -->
+    </div>
+    <div class="galeria">
+      <div class="obras_galeria">
+        <img src="img/1.png" alt="Imagem 1">
+        <div class="texto">O Contrato Social
+          <br>
+          <br>Rousseau propõe que a sociedade deve se basear em um acordo coletivo, em que todos cedem parte da
+          liberdade para garantir a liberdade de todos. A soberania deve estar nas mãos do povo.
+        </div>
+      </div>
+      <div class="obras_galeria">
+        <img src="img/2.png" alt="Imagem 2">
+        <div class="texto">
+          Emílio, ou Da Educação
+          <br><br>
+          Um tratado sobre educação que defende o desenvolvimento natural da criança, respeitando suas etapas e
+          incentivando a autonomia, em vez de apenas transmitir conhecimento.
+        </div>
+      </div>
+      <div class="obras_galeria">
+        <img src="img/3.png" alt="Imagem 3">
+        <div class="texto">Discurso sobre as Ciências e as Artes
+          <br><br>
+          Rousseau critica o progresso científico e artístico, argumentando que ele corrompe a moralidade e afasta o
+          homem da simplicidade e da virtude natural.
+        </div>
+      </div>
+      <div class="obras_galeria">
+        <img src="img/4.png" alt="Imagem 4">
+        <div class="texto">Júlio ou A Nova Heloísa
+          <br><br>
+          Um romance epistolar que explora paixões, virtude e sociedade, mostrando como sentimentos humanos e normas
+          sociais se confrontam.
+        </div>
+      </div>
+      <div class="obras_galeria">
+        <img src="img/5.png" alt="Imagem 5">
+        <div class="texto">Confissões
+          <br><br>
+          Autobiografia inovadora em que Rousseau revela sua vida, pensamentos e sentimentos com sinceridade,
+          inaugurando o gênero da introspecção pessoal.
+        </div>
+      </div>
+      <div class="obras_galeria">
+        <img src="img/6.png" alt="Imagem 6">
+        <div class="texto">Devaneios do Caminho Solitário
+          <br><br>
+          Obra póstuma em que Rousseau reflete sobre sua vida, natureza e sociedade enquanto caminha sozinho, unindo
+          filosofia, memória e contemplação.
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <h1 class="titulo_biografia">BIOGRAFIA</h1>
+
+
+
+  <div class="container3">
+    <div class="caixa_biografia">
+      <p class="biografia_texto">
+        Jean-Jacques Rousseau nasceu em Genebra (1712). Filho de um relojoeiro protestante, perdeu a mãe ao nascer e o
+        pai ainda criança. Foi educado por um pastor e, aos 16 anos, mudou-se para a Itália, onde chegou a se converter
+        ao catolicismo, mas depois retornou ao protestantismo. Tentou várias profissões sem sucesso, até que se mudou
+        para Paris (1732), onde conheceu Madame Warens, responsável por grande parte de sua formação. Viveu períodos de
+        instabilidade, mas também contou com protetores que lhe abriram caminhos. Em 1744, voltou a Paris, conheceu
+        Thérèse Lavasseur e teve cinco filhos com ela (todos enviados a orfanatos). Nessa época, aproximou-se do
+        Iluminismo, embora criticasse fortemente a sociedade e suas instituições. Em 1750, ganhou destaque ao vencer o
+        concurso da Academia de Dijon com o “Discurso sobre as Ciências e as Artes”, no qual afirmou que a civilização
+        corrompe a moral. Depois escreveu o “Discurso sobre a Desigualdade” (1754)
+      </p>
+    </div>
+<div class="conteiner_mapa_audio">
+    <div class="mapa">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27619.241040985433!2d6.116!3d46.2044!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c650693b5a7db%3A0x401f2b3f!2sGenebra%2C%20Su%C3%AD%C3%A7a!5e0!3m2!1spt-BR!2sbr!4v1690987654321"
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    <br><br>
+    <div class="audio">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/show/0RIkRDyqCWn32tymhcSNr6?utm_source=generator" width="100%"
+        height="200" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <!-- <p>"O homem nasce livre, e em toda a parte está acorrentado."<br>"O homem nasce bom, e a sociedade o corrompe"<br>"Para conhecer os homens, torna-se indispensável vê-los agir"</p> -->
+      </div>
+    </div>
+  </div>
+
+
+
+    <div class="titulo2">
+      <h1>CURIOSIDADE, JUVENTUDE E <span>MORTE:</span></h1>
+    </div>
+  
+    <div class="container2">
+      <div class="caixas">
+        <p class="titulo_caixa">CURIOSIDADE</p>
+        <p class="conteudo_caixa">Uma curiosidade interessante sobre Rousseau é que, embora fosse famoso por defender a bondade natural do ser humano e criticar a sociedade corruptora, ele próprio teve uma vida cheia de conflitos pessoais. Por exemplo, ele abandonou seus cinco filhos recém-nascidos em um orfanato, uma decisão que chocaria e contraria os princípios de educação que ele escreveria mais tarde em Émile.</p>
+      </div>
+  
+      <div class="caixas">
+        <p class="titulo_caixa">JUVENTUDE</p>
+        <p class="conteudo_caixa">Rousseau nasceu em Genebra em 1712 e perdeu a mãe ainda bebê, o que influenciou sua vida e personalidade. Cresceu sob a tutela do pai e recebeu uma educação irregular, que combinava liberdade e dificuldades. Na juventude, trabalhou como aprendiz e tutor, viajando por diferentes cidades europeias, experiências que moldaram suas ideias sobre sociedade, moral e educação.</p>
+      </div>
+  
+      <div class="caixas">
+        <p class="titulo_caixa">MORTE</p>
+        <p class="conteudo_caixa">Passou seus últimos anos em relativa solidão, enfrentando críticas de outros filósofos e perseguições políticas. Morreu em 1778, em Ermenonville, na França. Apesar das dificuldades pessoais e controvérsias, suas obras continuaram influentes, deixando um legado duradouro no pensamento político, pedagógico e filosófico ocidental.</p>
+      </div>
+  
+    </div>
+
+ 
+    <body>
+      <div class="titulo3"> 
+        <h1>REVISTA</h1>
+      </div>
+    
+      <!-- container que segura revista + imagem -->
+      <div class="container-flex">
+    
+        <!-- revista -->
+        <div class="revista">
+          <div class="revista-embed">
+            <iframe loading="lazy" 
+              src="https://www.canva.com/design/DAGwtBv0X7o/Wc4FbV6jH3hz5HQgMZJ6vA/view?embed" 
+              allowfullscreen="allowfullscreen" allow="fullscreen">
+            </iframe>
+          </div>
+        </div>
+    
+      </div>
+
+
+    <br><br>
+      <!-- footer -->
+      <footer>
+        <p>&copy; 2025. Gabriela Mezzadri Rankel. Entre em contato:</p>
+        <p><strong>E-mail:</strong> gabriela_rankel@estudante.sesisenai.org.br</p>
+    
+        <p>&copy; 2025. Pietro Francio de Miranda. Entre em contato:</p>
+        <p><strong>E-mail:</strong> pietro_miranda@estudante.sesisenai.org.br</p>
+      </footer>
+    </body>
+    </html>
